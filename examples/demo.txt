@@ -1,0 +1,20 @@
+init "Alice"
+commit "Initial commit"
+branch feature
+switch feature
+commit "Add login feature"
+switch main
+commit "Add payment feature"
+init "Bob Lee"
+commit "Fix login bug"
+log
+log --sort-by=author
+path feature main
+ancestors HEAD
+search "LOGIN"
+search --author="bob lee"
+branch feature
+switch hotfix
+path abcdef0 main
+commit Fix typo
+exit
